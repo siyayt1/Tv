@@ -1,6 +1,0 @@
-#EXTM3U
-#EXTINF:-1 tvg-id="1132" tvg-name="Star Plus HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Plus_HD.png" group-title="Entertainment", Star Plus HD
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c6255706bca250079aeaf1fc4474d1b9:eab6217aac6f1feec103120e6218eb43
-https://jiotvmblive.cdn.jio.com/bpk-tv/Star_Plus_HD_MOB/WDVLive/index.mpd|User-Agent=PlayTV/7.1.5 (Linux;Android 8.1.0) ExoPlayerLib/2.11.7&Cookie=__hdnea__=st=1796298373~exp=1796384773~acl=/*~hmac=08e74ec036430e50b346505017b09ed3424a0ca1a931a74b6dfc079ccf742476
