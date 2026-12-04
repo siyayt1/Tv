@@ -1,7 +1,0 @@
-#EXTM3U
-#EXTVLCOPT:http-user-agent=OTT_NAVIGATOR_USER_AGENT
-#EXTINF:-1 tvg-id="177" tvg-logo="https://img.media.jio.com/tvpimages/23/60/300001_1753177482990_l_medium.jpg" group-title="News",ABP News
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=http://sflex.fun/keylicense/300001
-http://sflex.fun/Sflex-Jio/300001/manifest.mpd
